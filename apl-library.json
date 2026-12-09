@@ -1,20 +1,20 @@
 {
-  "name": "coralogix_logger",
-  "package": "coralogix_logger",
-  "version": "1.0.0",
-  "title": "مكتبة coralogix_logger — مكتبة coralogix للغة APL للغة APL",
-  "description": "مكتبة coralogix للغة APL. كلمات عربية للغة APL تلف حزمة coralogix.",
-  "entry": "coralogix_logger_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "coralogix_logger"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "coralogix_logger"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-coralogix_logger"
+ "name": "coralogix_logger",
+ "package": "coralogix_logger",
+ "version": "1.0.0",
+ "title": "مكتبة coralogix_logger للغة APL",
+ "description": "مكتبة coralogix للغة APL. كلمات عربية للغة APL تلف حزمة coralogix.",
+ "entry": "coralogix_logger_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "coralogix_logger"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "coralogix_logger"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-coralogix_logger"
 }
