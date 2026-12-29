@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة coralogix_logger للغة APL
 
 مكتبة coralogix للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `coralogix`.
